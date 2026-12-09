@@ -1,0 +1,15 @@
+{
+  "tooltip.listening": { "one": "ntfy : %1 canal suivi", "other": "ntfy : %1 canaux suivis" },
+  "tooltip.paused": "ntfy : en pause (clic droit pour reprendre)",
+  "notInstalled": "Abonné ntfy non configuré",
+  "install": "Configurer",
+  "listening": "à l'écoute",
+  "paused": "en pause",
+  "topics": "Canaux",
+  "noTopics": "Aucun canal. Ajoutez-en un ci-dessous.",
+  "test": "Envoyer un message de test",
+  "testTitle": "Test depuis Omarchy",
+  "testMessage": "Si vous lisez ceci, le canal fonctionne.",
+  "remove": "Retirer le canal",
+  "addPlaceholder": "Ajouter un canal : nom ou https://serveur/canal"
+}

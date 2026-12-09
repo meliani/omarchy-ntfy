@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "meliani.ntfy",
+  "name": "ntfy",
+  "version": "1.0.0",
+  "author": "Mohamed El Meliani",
+  "license": "MIT",
+  "description": "Your ntfy push channels on the Omarchy desktop: pause or resume the subscriber, switch topics on and off, add or remove topics and send a test, all from the bar.",
+  "kinds": ["bar-widget"],
+  "entryPoints": { "barWidget": "Panel.qml" },
+  "barWidget": {
+    "displayName": "ntfy",
+    "description": "Manage your ntfy subscriptions from the bar (needs the ntfy CLI).",
+    "category": "Communication",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}

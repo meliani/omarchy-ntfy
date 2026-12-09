@@ -1,0 +1,15 @@
+{
+  "tooltip.listening": { "one": "ntfy: listening to %1 topic", "other": "ntfy: listening to %1 topics" },
+  "tooltip.paused": "ntfy: paused (right click to resume)",
+  "notInstalled": "ntfy subscriber not set up",
+  "install": "Set up",
+  "listening": "listening",
+  "paused": "paused",
+  "topics": "Topics",
+  "noTopics": "No topic yet. Add one below.",
+  "test": "Send a test message",
+  "testTitle": "Test from Omarchy",
+  "testMessage": "If you can read this, the topic works.",
+  "remove": "Remove topic",
+  "addPlaceholder": "Add a topic: name or https://server/topic"
+}
